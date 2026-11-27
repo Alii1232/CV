@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071629"/><stop offset="1" stop-color="#123c5b"/></linearGradient><linearGradient id="chip" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#55c7f0"/><stop offset="1" stop-color="#087eae"/></linearGradient></defs>
+<rect width="640" height="640" rx="46" fill="url(#bg)"/><g stroke="#55c7f0" stroke-width="8" fill="none" opacity=".55"><path d="M75 150h110v72h55M565 150H455v72h-55M75 490h110v-72h55M565 490H455v-72h-55"/><path d="M320 45v90M320 505v90M45 320h90M505 320h90"/></g>
+<rect x="190" y="190" width="260" height="260" rx="30" fill="#0c2740" stroke="url(#chip)" stroke-width="12"/><rect x="240" y="240" width="160" height="160" rx="18" fill="url(#chip)"/><path d="M275 320h90M320 275v90" stroke="#071629" stroke-width="18" stroke-linecap="round"/>
+<g stroke="#55c7f0" stroke-width="10" stroke-linecap="round"><path d="M230 160v-32M275 160v-32M320 160v-32M365 160v-32M410 160v-32M230 480v32M275 480v32M320 480v32M365 480v32M410 480v32M160 230h-32M160 275h-32M160 320h-32M160 365h-32M160 410h-32M480 230h32M480 275h32M480 320h32M480 365h32M480 410h32"/></g>
+<text x="320" y="555" font-family="Arial,sans-serif" font-size="26" text-anchor="middle" fill="#d9efff" letter-spacing="4">COMPUTER ENGINEERING</text></svg>
